@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Django
+*.log
+db.sqlite3
+*.pot
+*.pyc
+local_settings.py
+
+# Database
+*.sql~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+*.env
+
+# Migrations (if any)
+*/migrations/__pycache__/touch README.md
